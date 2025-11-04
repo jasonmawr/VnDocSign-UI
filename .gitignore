@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Production builds / artifacts
+build/
+dist/
+.eslintcache
+.cache/
+.parcel-cache/
+
+# Tests
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+startlog.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Local environment (KHÔNG commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Hosting / CI leftovers (nếu dùng)
+.netlify/
+.vercel/
+
+# Certificates / private keys
+*.pem
+*.pfx
